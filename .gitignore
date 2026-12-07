@@ -3,5 +3,3 @@ data.json
 storage/
 __pycache__/
 *.pyc
-java-engine/target/
-java-bot/target/
